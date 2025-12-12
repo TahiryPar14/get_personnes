@@ -11,6 +11,8 @@ public class Personne {
 	@GeneratedValue(strategy = GenerationType.AUTO)
 	private int id_pers;
 	private String nom;
+	private String prenom;
+	private Integer age;
 
 	/**
 	 *
@@ -19,10 +21,13 @@ public class Personne {
 
 	public Personne(){}
 
-	public Personne(int id_pers, String nom, String prenom) {
+
+
+	public Personne(int id_pers, String nom, String prenom, int age) {
 		this.id_pers = id_pers;
 		this.nom = nom;
 		this.prenom = prenom;
+		this.age = age;
 	}
 
 	/**=============================================================*/
@@ -31,19 +36,15 @@ public class Personne {
 	public int getId_pers() {
 		return id_pers;
 	}
-
 	public void setId_pers(int id_pers) {
 		this.id_pers = id_pers;
 	}
-
 	public String getNom() {
 		return nom;
 	}
-
 	public void setNom(String nom) {
 		this.nom = nom;
 	}
-
 	public String getPrenom() {
 		return prenom;
 	}
@@ -52,5 +53,12 @@ public class Personne {
 		this.prenom = prenom;
 	}
 
-	private String prenom;
+	public int getAge() {
+		return age;
+	}
+
+	public void setAge(int age) {
+		this.age = age;
+	}
+
 }
